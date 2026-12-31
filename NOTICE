@@ -1,0 +1,8 @@
+LoomLedger Memory v0.1
+Copyright 2026 LoomLedger Memory contributors
+Based on Ledger (Yuyue Li, https://github.com/Mr-Skeleton-Max/Ledger)
+and LoomFormer (Da Xiao et al., https://github.com/Caiyun-AI/LoomFormer).
+Both upstream projects use Apache-2.0. Changes include strict last-occurrence
+masking with matrix routing, block streaming, constrained ID lookup and
+temporal evaluation. Folio inspired the copying control. No Folio weights
+or code are distributed. Third-party data and tokenizers are separate.
